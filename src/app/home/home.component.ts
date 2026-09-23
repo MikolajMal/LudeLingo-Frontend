@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { QuizComponent } from '../quiz/quiz.component';
 
 @Component({
   selector: 'llf-home',
-  imports: [],
+  imports: [QuizComponent],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
 })

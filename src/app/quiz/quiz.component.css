@@ -1,4 +1,8 @@
 .quiz-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-top: 1000px;
     width: 100%;
     max-width: 600px;
     margin: 20px auto;
@@ -65,5 +69,10 @@
     .answers-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
+    }
+
+    .quiz-container {
+        margin: 100px auto;
+        gap: 10px;
     }
 }

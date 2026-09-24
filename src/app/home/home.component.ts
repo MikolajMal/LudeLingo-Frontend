@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { QuizComponent } from '../quiz/quiz.component';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'llf-home',
-  imports: [QuizComponent],
+  imports: [RouterLink],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
 })

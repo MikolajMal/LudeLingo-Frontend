@@ -6,7 +6,7 @@
   background-color: #f4f7f6;
 }
 
-.quiz-container {
+.menu-container {
   text-align: center;
   padding: 2.5rem;
   background: #ffffff;
@@ -14,7 +14,7 @@
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
-.quiz-title {
+.menu-title {
   color: #2c3e50;
   font-size: 2rem;
   margin-bottom: 2rem;
@@ -22,7 +22,7 @@
 }
 
 .quiz-btn {
-  background-color: #3498db;
+  background-color: #a1a1a1;
   color: white;
   border: none;
   padding: 0.8rem 2.5rem;
@@ -35,9 +35,9 @@
 }
 
 .quiz-btn:hover {
-  background-color: #2980b9;
+  background-color: #b3b3b3;
   transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(41, 128, 185, 0.3);
+  box-shadow: 0 6px 12px rgba(151, 151, 151, 0.3);
 }
 
 .quiz-btn:active {

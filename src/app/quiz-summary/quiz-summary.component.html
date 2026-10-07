@@ -1,0 +1,12 @@
+<div class="summary-container">
+    <h1 class="summary-title">Quiz Summary</h1>
+
+    <div class="score-badge">
+        Twój wynik: <span class="score-value">{{score()}}</span>
+    </div>
+
+    <div class="btn-group">
+        <button class="menu-btn" routerLink="/">Home</button>
+        <button class="menu-btn" (click)="onRetry()">Retry</button>
+    </div>
+</div>

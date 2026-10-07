@@ -1,0 +1,11 @@
+<div class="question-container">
+    <div class="question-card">
+        <h2 class="question-text">{{quizItem()?.word}}</h2>
+    </div>
+    <div class="answers-grid">
+        @for (answer of quizItem()?.allAnswers; track answer) {
+            <button [ngClass]="getAnswerSelectedClasses(answer)" (click)="onSelectedAnswer(answer)">{{answer}}</button>
+        }
+    </div>
+
+</div>

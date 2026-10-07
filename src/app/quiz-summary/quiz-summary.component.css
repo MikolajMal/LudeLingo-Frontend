@@ -1,0 +1,63 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+.summary-container {
+  text-align: center;
+  padding: 2.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.summary-title {
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.score-badge {
+  color: #2c3e50;
+  font-size: 1.3rem;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+}
+
+.score-value {
+  font-weight: 700;
+  color: #2c3e50; /* Możesz zmienić np. na #2e7d32 (zielony), jeśli chcesz wyróżnić wynik */
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.menu-btn {
+  background-color: #a1a1a1;
+  color: white;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 6px rgba(151, 151, 151, 0.2);
+}
+
+.menu-btn:hover {
+  background-color: #b3b3b3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(151, 151, 151, 0.3);
+}
+
+.menu-btn:active {
+  transform: translateY(0);
+}

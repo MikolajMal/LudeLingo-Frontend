@@ -1,11 +1,17 @@
 <div class="quiz">
-    @if (questionNumber() <= questionCount()) { <h2 class="quiz-text">Question {{questionNumber()}}/{{questionCount()}}
-        </h2>
-        <llf-quiz-item [quizItem]="currentQuizQuestion()" (answeredCorrectly)="handleAnswer($event)" />
-        @if(this.questionAnswered){
-            <button class="next-button" (click)="nextQuestion()">Next</button>
+    @if(quiz()){
+        @if (questionNumber() <= questionCount()) {
+            <h2 class="quiz-text">Question {{questionNumber()}}/{{questionCount()}}</h2>
+            <llf-quiz-item [quizItem]="currentQuizQuestion()" (answeredCorrectly)="handleAnswer($event)" />
+            @if(this.questionAnswered){
+                <button class="next-button" (click)="nextQuestion()">Next</button>
         }
-    }@else{
-        <llf-quiz-summary [score]="totalScore" (retry)="retry()"/>
+        }@else{
+            <llf-quiz-summary [score]="totalScore" (retry)="retry()"/>
+        }
+    }@else {
+        <div>
+            <h2>Loading quiz questions... ⏳</h2>
+        </div>
     }
 </div>

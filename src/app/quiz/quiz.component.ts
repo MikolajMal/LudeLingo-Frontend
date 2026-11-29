@@ -1,4 +1,4 @@
-import { Component, computed, signal, Signal } from '@angular/core';
+import { Component, computed, inject, signal, Signal } from '@angular/core';
 import { QuizService } from '../quiz.service';
 import { Quiz } from '../../quiz.model';
 import { QuizItemComponent } from '../quiz-item/quiz-item.component';
@@ -11,7 +11,8 @@ import { QuizSummaryComponent } from '../quiz-summary/quiz-summary.component';
   styleUrl: './quiz.component.css',
 })
 export class QuizComponent {
-  quiz = signal<Quiz | undefined>(undefined);
+  private quizService = inject(QuizService); 
+  quiz = this.quizService.getQuizSignal();
   currentQuestionIndex = signal<number>(0);
   currentQuizQuestion = computed(() => {
     const quiz = this.quiz();
@@ -22,10 +23,6 @@ export class QuizComponent {
   questionCount = computed(() => this.quiz()?.quizItems.length ?? 0);
   questionAnswered: boolean = false;
   totalScore: number = 0;
-
-  constructor(private quizService: QuizService) {
-    this.quiz.set(this.quizService.getQuizSignal()());
-  }
 
   handleAnswer(isAnswerCorrect: boolean) {
     this.questionAnswered = true;
@@ -43,7 +40,5 @@ export class QuizComponent {
     this.currentQuestionIndex.set(0);
     this.totalScore = 0;
     this.questionAnswered = false;
-    
-    this.quiz.update(q => this.quizService.getQuizSignal()());
   }
 }

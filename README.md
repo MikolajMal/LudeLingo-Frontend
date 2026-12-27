@@ -32,6 +32,11 @@ The project is in an early stage. The quiz flow is complete end to end, and more
 
 ## 🚀 Getting Started
 
+### Run the whole application (recommended)
+
+The quickest way to try LudeLingo is the Docker Compose setup in the [LudeLingo](https://github.com/MikolajMal/LudeLingo) repository. It builds the frontend, the API and the database and starts them with one command, so nothing else needs to be installed.
+
+
 The frontend needs the LudeLingo backend to load quizzes. The backend is expected on `http://localhost:5175`, the port used by its [Docker Compose setup](https://github.com/MikolajMal/LudeLingo#readme).
 
 ### Run locally (development)
@@ -73,4 +78,5 @@ The image serves the built app with Nginx on port 80. The Nginx configuration (`
 
 ## 🔗 Related Repositories
 
-- **Backend (ASP.NET Core Web API):** [MikolajMal/LudeLingo](https://github.com/MikolajMal/LudeLingo)
+- **Run everything with Docker Compose:** [MikolajMal/LudeLingo](https://github.com/MikolajMal/LudeLingo)
+- **Backend (ASP.NET Core Web API):** [MikolajMal/LudeLingo-Api](https://github.com/MikolajMal/LudeLingo-Api)

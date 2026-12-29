@@ -6,6 +6,9 @@
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
+<p>
+  <a href="https://github.com/MikolajMal/LudeLingo-Frontend/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/MikolajMal/LudeLingo-Frontend/ci.yml?branch=main&label=build" alt="CI status" /></a>
+</p>
 
 ## 📖 About
 
